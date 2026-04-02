@@ -1,0 +1,11 @@
+Model Information:
+* title:	Thorndyke Mansion
+* source:	https://sketchfab.com/3d-models/thorndyke-mansion-3e955e8061a84cebb2917c29c3bf4094
+* author:	World game (https://sketchfab.com/bradleywat128)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Thorndyke Mansion" (https://sketchfab.com/3d-models/thorndyke-mansion-3e955e8061a84cebb2917c29c3bf4094) by World game (https://sketchfab.com/bradleywat128) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
